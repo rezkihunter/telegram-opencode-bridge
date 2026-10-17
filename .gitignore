@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+session.json
+node_modules/
+logs/
+backup/
+*.log

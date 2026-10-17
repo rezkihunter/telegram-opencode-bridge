@@ -1,0 +1,13 @@
+{
+  "name": "telegram-opencode-bot",
+  "version": "1.0.0",
+  "description": "Jembatan Telegram -> OpenCode (tanpa dependency)",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "test": "node --test test/format.test.js test/commands.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
