@@ -2,6 +2,8 @@
 
 Jembatan Telegram → [OpenCode](https://opencode.ai) tanpa dependency eksternal (Node.js 18+). Kirim pesan dari Telegram, jalankan OpenCode CLI di VPS, kirim balik hasilnya.
 
+> Panduan lengkap (setup + cara pakai): **[TUTORIAL.md](TUTORIAL.md)**
+
 ## Fitur
 
 - Kirim prompt → jalankan `opencode run` di workdir, balas ke Telegram
